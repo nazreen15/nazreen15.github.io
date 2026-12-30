@@ -1,0 +1,10 @@
+[
+{"file":"Shirt 1","name":"Charcoal short-sleeve shirt","category":"Top","colour":"Black","occasion":"College"},
+{"file":"Shirt 2","name":"Teal floral shirt","category":"Top","colour":"Blue","occasion":"Casual outing"},
+{"file":"Shirt 3","name":"Dark grey shirt","category":"Top","colour":"Black","occasion":"Office"},
+{"file":"Shirt 4","name":"White printed shirt","category":"Top","colour":"White","occasion":"Everyday"},
+{"file":"Pant 1","name":"Grey joggers","category":"Bottom","colour":"Other","occasion":"Everyday"},
+{"file":"Pant 2","name":"Grey formal trousers","category":"Bottom","colour":"Other","occasion":"Office"},
+{"file":"Pant 3","name":"Beige linen pants","category":"Bottom","colour":"Beige","occasion":"Casual outing"},
+{"file":"Pant 4","name":"Dark blue jeans","category":"Bottom","colour":"Blue","occasion":"College"},
+{"file":"Pant 5","name":"Light blue jeans","category":"Bottom","colour":"Blue","occasion":"Travel"}]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "brownie",
+    "name": "Brownie",
+    "price": 0,
+    "description": "Homemade brownie"
+  },
+  {
+    "id": "birthday-cake",
+    "name": "Birthday Cake",
+    "price": 0,
+    "description": "Customised birthday cake"
+  },
+  {
+    "id": "brownie-slab",
+    "name": "Brownie Slab",
+    "price": 0,
+    "description": "Customised brownie slab"
+  },
+  {
+    "id": "chocolate-cookie-balls",
+    "name": "Chocolate Cookie Balls",
+    "price": 0,
+    "description": "Chocolate cookie balls"
+  },
+  {
+    "id": "cookie-tin",
+    "name": "Cookie Tin",
+    "price": 0,
+    "description": "Homemade cookies"
+  },
+  {
+    "id": "cupcakes",
+    "name": "Cupcakes",
+    "price": 0,
+    "description": "Freshly baked cupcakes"
+  }
+]
