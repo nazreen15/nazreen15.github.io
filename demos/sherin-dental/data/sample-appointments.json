@@ -1,0 +1,26 @@
+[
+  {
+    "id": "SDC00001",
+    "name": "Sample Patient A",
+    "phone": "9000000001",
+    "dob": "",
+    "age": "28",
+    "treatment": "Teeth Cleaning",
+    "date": "2027-01-08",
+    "time": "10:00",
+    "notes": "Demo record",
+    "status": "Pending"
+  },
+  {
+    "id": "SDC00002",
+    "name": "Sample Patient B",
+    "phone": "9000000002",
+    "dob": "",
+    "age": "35",
+    "treatment": "Root Canal Treatment",
+    "date": "2027-01-12",
+    "time": "17:30",
+    "notes": "Demo record",
+    "status": "Confirmed"
+  }
+]
