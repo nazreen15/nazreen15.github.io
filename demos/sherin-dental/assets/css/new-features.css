@@ -1,0 +1,94 @@
+/* New Sherin Dental Care frontend feature styles */
+.patient-results{min-height:220px}
+.empty-state{min-height:210px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#bfb7a8;padding:24px}
+.empty-state i{font-size:42px;color:var(--accent-color);margin-bottom:12px}
+.patient-appointment-item{border:1px solid rgba(212,175,55,.25);border-radius:10px;padding:18px;margin-bottom:14px;background:rgba(255,255,255,.025)}
+.patient-appointment-item p{margin:6px 0}
+.appointment-status{display:inline-block;padding:4px 12px;border-radius:30px;background:rgba(212,175,55,.16);color:#f0d77b;font-size:12px}
+.estimate-result-card{min-height:100%}
+.estimate-output{min-height:150px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;color:#d4af37}
+.estimate-output>i{font-size:32px}
+.estimate-output strong{font-size:clamp(24px,4vw,34px);color:#f0d77b}
+.estimate-output small{color:#bfb7a8}
+.preview-frame{min-height:280px;height:100%;border:1px dashed rgba(212,175,55,.55);border-radius:12px;overflow:hidden;position:relative;background:#11100e;display:flex;align-items:center;justify-content:center}
+.preview-frame img{width:100%;height:280px;object-fit:contain;background:#080808}
+.preview-label{position:absolute;z-index:2;top:12px;left:12px;padding:5px 9px;border-radius:4px;background:#d4af37;color:#111;font-size:10px;font-weight:800;letter-spacing:.5px}
+.preview-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 18px;color:#bfb7a8;gap:10px}
+.preview-empty i{font-size:42px;color:#d4af37}
+.preview-status{position:absolute;bottom:12px;left:12px;right:12px;background:rgba(0,0,0,.82);color:#e8e4dc;border-radius:7px;padding:9px 11px;font-size:12px;text-align:center}
+.form-text{color:#bfb7a8}
+@media(max-width:767px){.preview-frame{min-height:240px}.preview-frame img{height:240px}}
+
+/* Header and integrated estimator refinements */
+.header .logo .sitename{display:block;max-width:185px;font-size:clamp(22px,2vw,29px);line-height:1.08;white-space:normal;margin:0}
+.header .branding>.container{gap:18px}
+#treatment-cost-estimator .section-title{text-align:center;padding-bottom:24px}
+#treatment-cost-estimator .section-title h2{font-size:32px;font-weight:700;margin-bottom:10px}
+#treatment-cost-estimator .section-title p{color:var(--default-color);margin:0}
+@media(min-width:1200px){.header .logo{flex:0 0 175px}.header .logo .sitename{max-width:175px}.header .navmenu{flex:1;display:flex;justify-content:flex-end}}
+@media(max-width:1199px){.header .branding>.container{align-items:center}.header .logo .sitename{font-size:23px}}
+@media(min-width:1200px){
+  .header .logo{flex:0 0 185px}
+  .header .logo .sitename{font-size:23px;line-height:1.08;max-width:185px}
+  .navmenu ul{gap:0}
+  .navmenu>ul>li>a,.navmenu>ul>li>a:focus{font-size:13px;padding:18px 7px}
+}
+
+/* Keep the AI Smile Preview consent checkbox clearly visible and clickable. */
+.ai-smile-preview-page .smile-consent-checkbox{
+  appearance:auto !important;
+  -webkit-appearance:checkbox !important;
+  display:inline-block !important;
+  width:20px !important;
+  height:20px !important;
+  min-width:20px;
+  margin-top:.15rem;
+  opacity:1 !important;
+  visibility:visible !important;
+  accent-color:#d4af37;
+  cursor:pointer;
+  border:1px solid #d4af37 !important;
+}
+.ai-smile-preview-page .form-check-label{cursor:pointer}
+
+
+/* Know Your Teeth interactive chart */
+.know-your-teeth-page .section-title{text-align:center;padding-bottom:26px}
+.teeth-chart-card{overflow:hidden}
+.chart-topline{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.chart-topline .sdc-icon{margin:0;flex:0 0 48px}
+.chart-topline h3{margin:0}
+.chart-topline p,.quadrant-label{color:var(--default-color);font-size:13px}
+.dental-chart{border:1px solid rgba(212,175,55,.25);border-radius:16px;padding:18px 12px;background:linear-gradient(180deg,rgba(212,175,55,.045),rgba(255,255,255,.012))}
+.arch-label{text-align:center;font-weight:800;font-size:12px;letter-spacing:2px;color:#d4af37;margin:4px 0 10px}
+.tooth-arch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:start}
+.tooth-quadrant{min-width:0}
+.quadrant-label{text-align:center;font-size:10px;letter-spacing:.5px;margin-bottom:8px;text-transform:uppercase}
+.tooth-row{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
+.tooth-button{min-width:0;min-height:68px;padding:6px 1px 4px;border:1px solid rgba(212,175,55,.35);border-radius:9px;background:#fff;color:#3b3323;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;transition:transform .18s ease,background .18s ease,border-color .18s ease;}
+.tooth-button svg{width:clamp(15px,2.2vw,28px);height:clamp(19px,2.8vw,32px);fill:#fffdf5;stroke:#a88a39;stroke-width:1.7;transition:fill .18s ease}
+.tooth-button span{font-size:10px;font-weight:800;line-height:1}
+.tooth-button:hover,.tooth-button:focus-visible{border-color:#d4af37;transform:translateY(-2px);outline:2px solid rgba(212,175,55,.3);outline-offset:1px}
+.tooth-button.selected{background:#d4af37;color:#17130b;border-color:#d4af37;box-shadow:0 5px 15px rgba(212,175,55,.22)}
+.tooth-button.selected svg{fill:#fff8d8;stroke:#6e5415}
+.arch-divider{display:flex;justify-content:space-between;gap:10px;margin:18px 0;padding:9px 12px;border-block:1px dashed rgba(212,175,55,.35);font-size:10px;letter-spacing:1px;font-weight:800;color:#d4af37}
+.chart-legend{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:18px;color:var(--default-color);font-size:12px}
+.legend-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#d4af37;margin-right:6px}
+.tooth-detail-card{height:100%;transition:border-color .2s ease}
+.tooth-detail-card.has-selection{border-color:rgba(212,175,55,.65)}
+.tooth-detail-heading{display:flex;align-items:center;gap:15px;padding-bottom:18px;border-bottom:1px solid rgba(212,175,55,.2)}
+.tooth-large-icon{width:58px;height:58px;flex:0 0 58px;border-radius:15px;display:grid;place-items:center;background:rgba(212,175,55,.12);color:#d4af37;font-size:28px}
+.detail-eyebrow,.detail-label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:1px;font-weight:800;color:#d4af37;margin-bottom:7px}
+.tooth-detail-heading h3{margin:0 0 4px;font-size:clamp(20px,2.5vw,27px)}
+.tooth-detail-heading p,.tooth-detail-grid p{color:var(--default-color);margin:0;line-height:1.65}
+.tooth-detail-grid{display:grid;gap:18px;padding-top:20px}
+.tooth-detail-grid>div{padding-bottom:15px;border-bottom:1px solid rgba(212,175,55,.12)}
+.tooth-detail-grid .detail-tip{padding:14px;border:1px solid rgba(212,175,55,.22);border-radius:10px;background:rgba(212,175,55,.045)}
+.tooth-disclaimer{font-size:12px;line-height:1.6;color:var(--default-color);margin:18px 0 0}
+.tooth-types-card{height:100%}
+.tooth-type-item{display:flex;gap:13px;align-items:flex-start;padding:15px 0;border-bottom:1px solid rgba(212,175,55,.16)}
+.type-number{display:grid;place-items:center;flex:0 0 36px;height:36px;border-radius:9px;background:rgba(212,175,55,.12);color:#d4af37;font-weight:800;font-size:12px}
+.tooth-type-item strong{display:block;margin-bottom:3px}
+.tooth-type-item p{margin:0;color:var(--default-color);font-size:13px;line-height:1.5}
+@media(max-width:767px){.dental-chart{padding:12px 6px}.tooth-arch{gap:4px}.tooth-row{gap:2px}.tooth-button{min-height:55px;border-radius:6px;padding:4px 0}.tooth-button span{font-size:8px}.quadrant-label{font-size:8px;letter-spacing:0}.chart-legend{font-size:11px}.arch-divider{font-size:9px;padding:8px}.chart-topline{align-items:flex-start}}
+@media(max-width:380px){.tooth-button{min-height:48px}.tooth-button svg{width:14px;height:18px}.tooth-button span{font-size:7px}}

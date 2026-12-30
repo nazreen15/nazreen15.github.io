@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Appointment - Sherin Dental Care</title>
+  <meta name="description" content="Book your dental appointment at Sherin Dental Care, Palayamkottai.">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/clinic.css" rel="stylesheet">
+  <style>
+    /* Keep the time-picker clock at the right side of the input box */
+    .time-input-wrap {
+      position: relative;
+      width: 100%;
+    }
+    .time-input-wrap input[type="time"] {
+      width: 100%;
+      box-sizing: border-box;
+      padding-right: 42px;
+      text-align: left;
+    }
+    .time-input-wrap input[type="time"]::-webkit-calendar-picker-indicator {
+      position: absolute;
+      right: 12px;
+      margin: 0;
+      cursor: pointer;
+    }
+  </style>
+
+  <!-- =======================================================
+  * Template Name: Sherin Dental Care
+  * Template URL: https://bootstrapmade.com/dental clinic-bootstrap-template/
+  * Updated: Jul 23 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+<script src="../back.js"></script></head>
+
+<body class="appointment-page">
+  <header id="header" class="header fixed-top">
+    <div class="topbar d-flex align-items-center dark-background">
+      <div class="container d-flex justify-content-center justify-content-md-between">
+        <div class="contact-info d-flex align-items-center">
+          <i class="bi bi-envelope d-flex align-items-center"><a href="mailto:sherindentalcare@gmail.com">sherindentalcare@gmail.com</a></i>
+          <i class="bi bi-phone d-flex align-items-center ms-4"><a href="tel:+919043049486">+91 90430 49486</a></i>
+        </div>
+        <div class="d-none d-md-flex align-items-center" style="color:#fff"><i class="bi bi-clock me-2"></i><span>Mon – Sat: 9:30 AM – 8:30 PM</span></div>
+      </div>
+    </div>
+    <div class="branding d-flex align-items-center">
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center"><h1 class="sitename">Sherin Dental Care</h1></a>
+        <nav id="navmenu" class="navmenu">
+  <ul>
+    <li><a href="index.html" >Home</a></li>
+    <li><a href="about.html" >About</a></li>
+    <li><a href="reviews.html" >Reviews</a></li>
+    <li><a href="services.html" >Services</a></li>
+    <li><a href="appointment.html" class="active">Appointment</a></li>
+    <li><a href="patient-dashboard.html" >Patient Dashboard</a></li>
+    <li><a href="know-your-teeth.html">Know Your Teeth</a></li>
+    <li class="dropdown"><a href="#"><span>Explore</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+      <ul>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="admin.html" >Admin</a></li>
+      </ul>
+    </li>
+    <li><a href="contact.html" >Contact</a></li>
+  </ul>
+  <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+</nav>
+      </div>
+    </div>
+  </header>
+  <main class="main">
+<div class="page-title"><div class="heading"><div class="container"><div class="row d-flex justify-content-center text-center"><div class="col-lg-8">
+      <h1 class="heading-title">Appointment</h1><p class="mb-0">Choose your treatment, date and time. We will confirm your visit on WhatsApp or by phone.</p></div></div></div></div>
+      <nav class="breadcrumbs"><div class="container"><ol><li><a href="index.html">Home</a></li><li class="current">Appointment</li></ol></div></nav></div><section id="appointment" class="section"><div class="container"><div class="row gy-4">
+ <div class="col-lg-7" data-aos="fade-up"><div class="sdc-card"><h3 class="mb-4">Book Your Dental Appointment</h3>
+ <form id="apptForm" class="sdc-form"><div class="row g-3">
+ <div class="col-md-6"><label for="an">Full name *</label><input id="an" name="name" class="form-control" required></div>
+ <div class="col-md-6"><label for="ap">Mobile number *</label><input id="ap" name="phone" class="form-control" inputmode="tel" placeholder="10-digit number" required></div>
+ <div class="col-md-6"><label for="dobDisplay">Date of Birth</label><div class="date-display-wrap"><input id="dobDisplay" type="text" class="form-control" placeholder="dd-mm-yyyy" readonly aria-label="Selected date of birth"><button type="button" id="openDobCalendar" class="date-calendar-btn gold-calendar-btn" aria-label="Choose date of birth"><i class="bi bi-calendar-event"></i></button><input id="dob" type="date" name="dob" class="native-date-picker" max="2026-11-22" lang="en-GB"></div></div><div class="col-md-6"><label for="age">Age</label><input id="age" type="number" name="age" class="form-control" placeholder="Enter your age" min="0" max="120" step="1"></div>
+ <div class="col-12"><small class="text-muted">Enter either your Date of Birth or your Age. If you select Date of Birth, your age will be calculated automatically.</small></div>
+ <div class="col-md-6"><label for="at">Treatment *</label><select id="at" name="treatment" class="form-select" required><option value="">Select treatment</option><option>Dental Check-up</option><option>Scaling & Cleaning</option><option>Fillings</option><option>Root Canal Treatment</option><option>Tooth Extraction</option><option>Dentures</option><option>Paediatric Dentistry</option><option>Teeth Whitening</option><option>Smile Designing</option><option>Orthodontic Braces</option><option>Dental Implants</option><option>Veneers</option><option>Laser Dentistry</option><option>Other / Not sure</option></select></div>
+ <div class="col-md-6"><label for="apptDate">Preferred date (dd-mm-yyyy) *</label><div class="date-display-wrap"><input id="apptDateDisplay" type="text" class="form-control" placeholder="dd-mm-yyyy" readonly aria-label="Selected preferred date"><button type="button" id="openApptCalendar" class="date-calendar-btn gold-calendar-btn" aria-label="Choose preferred date"><i class="bi bi-calendar-event"></i></button><input id="apptDate" type="date" name="date" class="native-date-picker" required lang="en-GB"></div></div>
+ <div class="col-md-6"><label for="atm">Preferred time *</label><div class="time-input-wrap"><input id="atm" name="time" type="time" class="form-control" min="09:30" max="20:00" step="60" required></div><small class="time-hint">Available between 9:30 AM and 8:00 PM</small></div>
+ <div class="col-12"><label for="an2">Message (optional)</label><textarea id="an2" name="notes" rows="3" class="form-control" placeholder="Tell us about your tooth problem"></textarea></div>
+ <div class="col-12"><div id="apptError" class="sdc-note" style="display:none;border-color:#c0392b"></div><button class="sdc-btn" type="submit">Request Appointment</button>
+ <p class="small mt-3 mb-0">Your details are used only to arrange your appointment. Timings are Monday – Saturday, 9:30 AM to 8:00 PM. Sunday by appointment.</p></div></div></form>
+ <div id="apptSuccess"></div></div></div>
+ <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100"><div class="sdc-card sdc-side">
+ <div class="item"><i class="bi bi-clock"></i><div><h6>Consulting Time</h6><p>Monday – Saturday, 9:30 AM to 8:00 PM<br>Sunday: By appointment</p></div></div>
+ <div class="item"><i class="bi bi-telephone"></i><div><h6>Call Us</h6><p><a href="tel:+919043049486">+91 90430 49486</a><br><a href="tel:+919488472538">+91 94884 72538</a></p></div></div>
+ <div class="item"><i class="bi bi-geo-alt"></i><div><h6>Address</h6><p>235, First Floor, Thiruchendur Road, Palayamkottai, Tamil Nadu – 627002</p></div></div><div class="item"><i class="bi bi-instagram"></i><div><h6>Instagram</h6><p><a href="https://www.instagram.com/sherin_dental_care/" target="_blank" rel="noopener noreferrer">@sherin_dental_care</a></p></div></div>
+ <a class="sdc-btn green" href="https://wa.me/919043049486?text=Hi%20sir%2Fmam%2CI%20need%20more%20info%20on%20this." target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp Us</a></div></div></div></div></section>
+  </main>
+  <footer id="footer" class="footer-16 footer position-relative">
+
+    <div class="container">
+
+      <div class="footer-main" data-aos-delay="100">
+        <div class="row align-items-start">
+
+          <div class="col-lg-5">
+            <div class="brand-section">
+              <a href="index.html" class="logo d-flex align-items-center mb-4">
+                <span class="sitename">Sherin Dental Care</span>
+              </a>
+              <p class="brand-description">Gentle, affordable and advanced dental care for the whole family, so you can smile with confidence.</p>
+
+              <div class="contact-info mt-5">
+                <div class="contact-item">
+                  <i class="bi bi-geo-alt"></i>
+                  <span>235, Tiruchendur Main Rd, opp. to Ganesh stores, market, Palayamkottai, Tirunelveli, Tamil Nadu 627002</span>
+                </div>
+                <div class="contact-item">
+                  <i class="bi bi-telephone"></i>
+                  <span>+91 90430 44986</span>
+                </div>
+                <div class="contact-item">
+                  <i class="bi bi-envelope"></i>
+                  <span>sherindentalcare@gmail.com</span>
+                </div>
+				<div class="contact-item">
+                  <i class="bi bi-instagram"></i>
+                  <span><a href="https://www.instagram.com/sherin_dental_care/" target="_blank" rel="noopener noreferrer">@sherin_dental_care</a></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="footer-nav-wrapper">
+              <div class="row">
+
+                <div class="col-6 col-lg-3">
+                  <div class="nav-column">
+                    <h6>Clinic</h6>
+                    <nav class="footer-nav">
+                      <a href="about.html" class="secondary-cta">
+                    <span>About us</span></a>
+                      <a href="gallery.html" class="secondary-cta">
+                    <span>Gallery</span></a>
+					  <a href="reviews.html" class="secondary-cta">
+                    <span>Reviews</span></a>
+                      <a href="services.html" class="secondary-cta">
+                    <span>Services</span></a>
+                    </nav>
+                  </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                  <div class="nav-column">
+                    <h6>Connect</h6>
+                    <nav class="footer-nav">
+                      <a href="appointment.html" class="secondary-cta">
+                    <span>Book appointment</span></a>
+                      <a href="contact.html" class="secondary-cta">
+                    <span>Contact us</span></a>
+                      <a href="contact.html" class="secondary-cta">
+                    <span>Get in touch</span></a>
+                      <a href="contact.html" class="secondary-cta">
+                    <span>Follow Us</span></a>
+                    </nav>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="bottom-content" data-aos-delay="300">
+          <div class="row align-items-center">
+
+            <div class="col-lg-6">
+              <div class="copyright">
+                <p>© <span class="sitename">Sherin Dental Care</span>. All rights reserved.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="legal-links">
+                <a href="#!">Privacy Policy</a>
+                <a href="#!">Terms of Service</a>
+                <a href="#!">Cookie Policy</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <a href="https://wa.me/919043049486?text=Hi%20sir%2Fmam%2CI%20need%20more%20info%20on%20this." class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a> <!-- Scroll Top -->
+  <a href="#!" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/clinic.js"></script>
+
+</body>
+
+</html>
